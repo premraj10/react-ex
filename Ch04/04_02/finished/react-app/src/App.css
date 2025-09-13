@@ -1,0 +1,52 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    /* 
+      This is an example of a CSS animation. CSS animations consist of two components: 
+      keyframe declaration (the @keyframes rule) and the animation declaration (here, 
+      the animation property).
+
+      The animation property is a shorthand for setting the following properties: animation-name, 
+      animation-duration, animation-timing-function, animation-delay, animation-iteration-count, 
+      animation-direction, animation-fill-mode, and animation-play-state.
+
+      The value 'App-logo-spin infinite 20s linear' sets the name of the animation to 'App-logo-spin', 
+      sets the animation to run indefinitely, sets the length of the animation to 20 seconds, 
+      and sets the timing function to 'linear', meaning the animation will run at a constant speed 
+      from start to finish.
+    */
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
